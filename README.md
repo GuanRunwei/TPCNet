@@ -1,4 +1,4 @@
-## Get started
+## Get started of TPCNet based on the dataset of Talk2Radar (based on VoD dataset)
 
 ### Changes from original mmdet3d repo
 
